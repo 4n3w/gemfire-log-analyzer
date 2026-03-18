@@ -87,7 +87,7 @@ def run_analyzer(log_path, reset=False, expert="general", clean=False):
     diagnostic_query = (
         "Analyze these logs for any disruption in service. Start by identifying "
         "the exact moment the cluster behavior deviated from 'Normal'. "
-        "Then, describe the chain of events: Who was affected first? How did it "
+        "Then, describe the chain of events: Who was affected first? How did it. Include timestamps and timeframes. "
         "spread to other nodes? Finally, summarize what was NOT found to rule out "
         "obvious culprits like network partitions or crashes."
     )
